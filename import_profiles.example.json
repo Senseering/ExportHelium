@@ -1,0 +1,8 @@
+[
+  {
+    "label": "my-chirpstack",
+    "base_url": "https://your-chirpstack-instance.example.com",
+    "api_key": "eyJ...",
+    "tenant_id": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+  }
+]

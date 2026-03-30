@@ -1,0 +1,16 @@
+# ── Credentials (each user configures their own) ───────────────────────────
+import_profiles.json
+
+# ── Export output files (backups, not source code) ─────────────────────────
+*_backup.json
+*_backup.csv
+*_full.json
+*_full.csv
+import_results.json
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
